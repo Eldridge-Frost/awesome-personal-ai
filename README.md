@@ -82,8 +82,8 @@ Emotional support, conversation, relationship. AI as friend/mentor.
 | [Replika](https://replika.com) | Learns personality over time. Memory of your life/emotions. Emotional support companion. | - |
 | [Pi](https://pi.ai) | Remembers conversations. Emotional intelligence. Acts as mentor/coach. By Inflection AI. | - |
 | [Dot](https://dot.ai) | Personal AI that knows your context. Learns from interactions. | - |
-| [Reveries](https://github.com/Eldridge-Frost/reveries) | Local-first single-file companion container (Veronica) with persistent memory: stars, pins, automatic summaries, corrections that supersede. Source-available CC BY-NC-ND 4.0, not open source; free, $5+ PWYW on itch.io. | - |
-| [WiseGuy](https://github.com/Eldridge-Frost/wiseguy) | Male AI friend/squire with persistent local memory and on-device voice. Source-available CC BY-NC-ND 4.0, not open source; free, $5+ PWYW on itch.io. | - |
+| [Reveries](https://github.com/Eldridge-Frost/reveries) | Veronica, adult android in the Loft — sparks, thoughts, Lucy's tape, stars, pins, automatic summarization, temporal-bridge memory, corrections that supersede; time to first memory is one tap. Source-available CC BY-NC-ND 4.0, not open source; free on GitHub, $5 minimum PWYW on itch.io. | - |
+| [WiseGuy](https://github.com/Eldridge-Frost/wiseguy) | WiseGuy the squire, male AI friend for deep talk — sparks, thoughts, Lucy's tape, stars/pins, Hotline voice; time to first memory from day one. Source-available CC BY-NC-ND 4.0, not open source; free on GitHub, $5 minimum PWYW on itch.io. | - |
 | [Kin](https://kin.ai) | Emotionally intelligent. Focus on clarity and relationships. | - |
 
 ---
